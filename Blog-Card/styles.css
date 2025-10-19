@@ -1,0 +1,86 @@
+
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    place-items: center;
+    background-color: #F4D04E;
+}
+.attribute{
+    grid-column-start: 2;
+    grid-row-start: 3;
+}
+.card{
+    grid-row-start: 2;
+    grid-column-start: 2;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width:384px;
+    height:522px;
+    background-color: white;
+    border:solid;
+    border-radius: 20px;
+    padding-left: 24px;
+    padding-right: 24px;
+    padding-top: 24px;
+    box-shadow: 10px 5px 5px black;
+}
+
+.card .top{
+    align-self: center;
+    width: 336px;
+    height: 200px;
+    border-radius: 10%;
+}
+
+.card h4{
+    width: 82px;
+    height: 29px;
+    background-color: #F4D04E;
+    font-family: Figtree Medium;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0px;
+    padding-left: 12px;
+    padding-bottom: 4px;
+    padding-right: 12px;
+    padding-top: 4px;
+}
+.card h2{
+    font-family: Figtree Extra Bold;
+    font-size: 24px;
+    line-height: 150%;
+    letter-spacing: 0px;
+}
+
+.card h2:active{
+    color:#F4D04E
+}
+.card p {
+    font-family: Figtree Medium;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0px;
+}
+
+
+.footer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:24px;
+}
+.footer img{
+    width: 32px;
+    height: 32px;
+}
+footer p{
+    font-family: Figtree Extra Bold;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0px;
+}
